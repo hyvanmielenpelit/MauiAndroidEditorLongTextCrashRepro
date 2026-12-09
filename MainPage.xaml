@@ -1,0 +1,5 @@
+﻿<ContentPage x:Class="EditorLongTextCrash.MainPage">
+
+    <Editor x:Name="LongEditor" />
+
+</ContentPage>

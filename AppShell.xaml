@@ -1,0 +1,11 @@
+<Shell
+    x:Class="EditorLongTextCrash.AppShell"
+    xmlns:local="clr-namespace:EditorLongTextCrash"
+    Title="EditorLongTextCrash">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>
